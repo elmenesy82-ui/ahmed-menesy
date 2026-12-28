@@ -1,0 +1,8 @@
+#top img{height:auto}
+body{margin:0;font-family:'IBM Plex Sans Arabic',sans-serif;background:#F4F6F5}
+a{color:#066353;text-decoration:none}a:hover{color:#102C46}
+html{scroll-behavior:smooth}input,select,textarea{box-sizing:border-box;width:100%;max-width:100%;min-width:0}
+[hidden]{display:none!important}
+[data-mode],[data-year],[data-filter]{background:#FFFFFF;color:#066353;border:1px solid #066353}
+[aria-pressed="true"]{background:#066353;color:#FFFFFF}
+@media(max-width:700px){header>div{padding:10px 16px!important;gap:6px!important}header nav{flex-wrap:nowrap!important;overflow-x:auto;max-width:100%;white-space:nowrap}header a>span:first-child{width:48px!important;height:48px!important}header a img{width:40px!important;height:40px!important}}

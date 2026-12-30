@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elmenesy82-ui.github.io/ahmed-menesy/sitemap.xml
